@@ -1,0 +1,22 @@
+meta {
+  name: Create Project
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/v1/projects
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Muj testovaci projekticek"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

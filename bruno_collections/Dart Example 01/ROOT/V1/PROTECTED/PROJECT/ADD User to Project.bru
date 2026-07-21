@@ -1,0 +1,22 @@
+meta {
+  name: ADD User to Project
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/v1/projects/69b98561736407833b000000/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "user_id": "69b195de4c5ced4180000000"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

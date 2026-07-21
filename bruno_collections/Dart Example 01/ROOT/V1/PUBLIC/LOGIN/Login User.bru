@@ -1,0 +1,31 @@
+meta {
+  name: Login User
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/v1/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "sifrovanytestik@example.com",
+    "password": "heslo12345"
+  }
+}
+
+script:post-response {
+  // Načteme celou JSON odpověď ze serveru
+  const data = res.getBody();
+  
+  // Uložíme hodnotu "token" do proměnné s názvem "jwt_token"
+  bru.setVar("jwt_token", data.token);
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

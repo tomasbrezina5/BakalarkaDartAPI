@@ -1,0 +1,6 @@
+# Tajné soubory
+.env
+
+# Vygenerované složky Dart Frog a Dart
+.dart_frog/
+.dart_tool/

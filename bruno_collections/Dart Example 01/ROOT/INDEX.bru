@@ -1,0 +1,33 @@
+meta {
+  name: INDEX
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{URL}}
+  body: none
+  auth: inherit
+}
+
+headers {
+  ~Authorization: Bearer {{AUTH}}
+}
+
+script:post-response {
+  const responseData = res.getBody(); 
+  console.log(responseData);
+  const accessToken = responseData;
+  bru.setEnvVar('AUTH', accessToken,'collection'); 
+}
+
+tests {
+  const responseData = req.getBody(); 
+  const accessToken = responseData;
+  bru.setVar('AUTH', accessToken); 
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,39 @@
+meta {
+  name: Add Data
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/v1/data/data_69fc6408f34cb5f230000000
+  body: json
+  auth: inherit
+}
+
+body:json {
+  [
+    {
+      "device_id": "KESP_01",
+      "session_id": "1",
+      "parameter": "CO2",
+      "value": 850
+    },
+    {
+      "device_id": "KESP_01",
+      "session_id": "1",
+      "parameter": "TEMP",
+      "value": 22.4
+    },
+    {
+      "device_id": "KESP_01",
+      "session_id": "1",
+      "parameter": "HUM",
+      "value": 45.8
+    }
+  ]
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

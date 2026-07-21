@@ -1,0 +1,22 @@
+meta {
+  name: POST Add Other User
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/v1/projects/6981dd9718004bf3e3000000/service_accounts/69c642223bd128c658000000/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "user_id": "69b9b5632fb72ea963000000"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

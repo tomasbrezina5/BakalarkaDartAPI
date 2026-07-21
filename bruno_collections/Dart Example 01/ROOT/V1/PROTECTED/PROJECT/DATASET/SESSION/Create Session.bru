@@ -1,0 +1,22 @@
+meta {
+  name: Create Session
+  type: http
+  seq: 7
+}
+
+post {
+  url: http://localhost:8080/v1/projects/69b98561736407833b000000/datasets/data_69fa0432ae4cc7049c000000/sessions
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Ranni_Testik"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

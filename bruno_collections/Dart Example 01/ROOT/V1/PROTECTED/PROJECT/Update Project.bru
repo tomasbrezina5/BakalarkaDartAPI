@@ -1,0 +1,22 @@
+meta {
+  name: Update Project
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:8080/v1/projects/6981dd9718004bf3e3000000
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Můj přejmenovanýý projekt"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

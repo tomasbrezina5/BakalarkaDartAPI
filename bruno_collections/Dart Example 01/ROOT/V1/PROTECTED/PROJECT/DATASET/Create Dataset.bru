@@ -1,0 +1,23 @@
+meta {
+  name: Create Dataset
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/v1/projects/69b98561736407833b000000/datasets
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Tlak",
+    "note": "Měření tlaku"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
